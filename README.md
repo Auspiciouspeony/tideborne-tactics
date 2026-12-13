@@ -1,8 +1,8 @@
 # ◈ Tideborne — Siege of the Drowned Crown
 
-[![make.fun](https://img.shields.io/badge/make.fun-turn--based%20tactics-0e6e8c)](https://make.fun)
-[![license](https://img.shields.io/badge/license-MIT-ffd166)](LICENSE)
-[![no build step](https://img.shields.io/badge/build-none%20·%20static%20files-2ee6a8)](#run-it)
+[![make.fun · best-turn-based-tactics-game-20261213-1600](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Auspiciouspeony/tideborne-tactics/rank.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
+[![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/Auspiciouspeony/tideborne-tactics/reward.svg)](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600?utm_source=github&utm_medium=readme&utm_campaign=best-turn-based-tactics-game-20261213-1600)
 
 An isometric turn-based tactics game on the tide-isles of Vesskar. The
 Drowned King has raised his court from the sea floor; six tidewardens hold
