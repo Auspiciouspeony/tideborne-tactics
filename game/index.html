@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tideborne — Siege of the Drowned Crown</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<canvas id="board" aria-label="Tideborne turn-based tactics board"></canvas>
+
+<header id="topbar">
+  <div class="brand"><span class="brand-mark">◈</span><div><strong>TIDEBORNE</strong><small>Siege of the Drowned Crown</small></div></div>
+  <div id="turn-strip" aria-label="Turn order"></div>
+  <div id="objective"><span id="obj-label">OBJECTIVE</span><strong id="obj-text">Rout the brine host</strong><span id="turn-count">Turn 1</span></div>
+</header>
+
+<aside id="unit-card" class="panel hidden"></aside>
+<aside id="forecast" class="panel hidden"></aside>
+
+<div id="banner" class="hidden"><span id="banner-small"></span><strong id="banner-big"></strong></div>
+
+<nav id="actions" class="hidden">
+  <button data-act="attack"><kbd>1</kbd>⚔ Attack</button>
+  <button data-act="ability" id="ability-btn"><kbd>2</kbd>✦ Ability</button>
+  <button data-act="item"><kbd>3</kbd>🧪 Tonic <span id="tonic-n">×2</span></button>
+  <button data-act="wait"><kbd>4</kbd>◉ Wait</button>
+  <button data-act="undo"><kbd>U</kbd>↩ Undo move</button>
+</nav>
+
+<footer id="bottombar">
+  <div id="log" aria-live="polite"></div>
+  <div id="controls">
+    <button id="threat-btn" title="Show enemy threat range (T)">◎ Threat <kbd>T</kbd></button>
+    <button id="help-btn" title="How to play (H)">? Help</button>
+    <button id="sound-btn" title="Sound on/off">♪ Sound</button>
+    <button id="restart-btn" title="Restart map">↻ Restart</button>
+    <button id="end-turn">End turn <kbd>E</kbd> ➜</button>
+  </div>
+</footer>
+
+<div id="overlay"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
