@@ -1,3 +1,10 @@
+// Tideborne — Siege of the Drowned Crown: an isometric turn-based tactics campaign
+// on a drowned island at sunset. Four maps (rout, seize the beacon, hold the reef
+// gate against tide-borne waves, slay the Drowned King), six hero classes with
+// chain lightning, arrow rain and blink-crit abilities, flanking and high-ground
+// forecast math shown before every strike, and an enemy planner that scores every
+// move and action. The entrypoint below hands the static game and its screenshots
+// to the grader and writes the dossier the judge reads.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
